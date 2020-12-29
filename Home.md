@@ -19,12 +19,12 @@ These are a bunch of similar packages:
   itself to make the keystrokes transparent.»
 * [command-log-mode](https://github.com/lewang/command-log-mode)
   «**Show event history and command history of some or all buffers.**»
-* [show-key](https://www.emacswiki.org/emacs/ShowKey)
+* [showkey](https://www.emacswiki.org/emacs/ShowKey)
   «**Show keys as you use them.**
    Provides two ways to show keys: last key in a tooltip or a log of
    last keys in a separate frame»
 * `view-lossage` (built-in function)
-  «**Display last few input keystrokes and the commands run**»
+  «**Display last few input keystrokes and the commands run**.»
 
 @tarsius: *I don't know which you should use, all I can say is this:
 `command-log-mode` already existed when I wrote `keycast`, so I
