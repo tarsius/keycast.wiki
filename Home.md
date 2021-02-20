@@ -1,5 +1,9 @@
 Please feel free to make additions.
 
+## Tips
+
+* To hide certain events use for example `(push '(self-insert-command nil nil) keycast-substitute-alist)` to substituted "nothing" for `self-insert-command`.
+
 ## Similar packages
 
 These are a bunch of similar packages:
