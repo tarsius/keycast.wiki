@@ -2,7 +2,16 @@ Please feel free to make additions.
 
 ## Tips
 
-* To hide certain events use for example `(push '(self-insert-command nil nil) keycast-substitute-alist)` to substituted "nothing" for `self-insert-command`.
+* To hide certain events use for example
+  `(push '(self-insert-command nil nil) keycast-substitute-alist)`
+  to substituted "nothing" for `self-insert-command`.
+
+## Compatibility with other mode line packages
+
+[`minion`'s wiki][1] has some information about compatibility with
+other mode-line related packages, which also applies to `keycast`.
+
+[1]: https://github.com/tarsius/minions/wiki
 
 ## Similar packages
 
