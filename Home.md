@@ -39,14 +39,14 @@ These are a bunch of similar packages:
 * `view-lossage` (built-in function)
   «**Display last few input keystrokes and the commands run**.»
 
-@tarsius: *I don't know which you should use, all I can say is this:
+*I don't know which you should use, all I can say is this:
 `command-log-mode` already existed when I wrote `keycast`, so I
 probably did not like the former.  Just looked at the screenshot
 again... yep don't like it.  `keypression` looks very nice; it's
 quite possible that you prefer it for certain use-cases but prefer
 `keycast` when something simpler does the trick.  The `keystrokes`
 repository does not feature a screenshot (hint hint), so I locked
-at the code; it's basically `view-lossage` on a hook.*
+at the code; it's basically `view-lossage` on a hook.* -- Jonas
 
 ## Recording packages
 
